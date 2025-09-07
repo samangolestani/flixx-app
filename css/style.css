@@ -1,0 +1,101 @@
+.pagination {
+    margin-top: 20px;
+}
+
+.page-counter {
+    margin-top: 10px;
+}
+
+.alert {
+    background: red;
+    padding: 10px, 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.alert-success {
+    background-color: green;
+}
+
+.main-footer .container .social-links {
+    display: flex;
+    font-size: 20px;
+}
+
+.main-footer .container .social-links a {
+    margin-left: 10px;
+    color: #fff
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --color-primary: #020d18;
+    --color-secondary: #f1c40f;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    background: var(--color-primary);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.text-primary {
+    color: var(--color-primary);
+}
+
+.text-secondray {
+    color: var(--color-secondary);
+}
+
+.main-footer .container .social-links a:hover {
+    color: var(--color-secondary);
+}
+
+.search {
+    padding: 60px;
+    margin-bottom: 40px;
+}
+
+.search .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.search .container h2 {
+    margin-bottom: 20px;
+}
+
+/* Movie Details */
+.details-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 0 30px;
+}
+
+.details-top img {
+    width: 400px;
+    height: 100%;
+    margin-right: 60px;
+    object-fit: cover;
+}
